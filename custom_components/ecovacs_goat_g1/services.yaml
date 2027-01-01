@@ -1,0 +1,30 @@
+start_border_mowing:
+  name: Start border mowing
+  description: Start mowing along the border with the Ecovacs Goat G1.
+
+start_zone:
+  name: Start zone mowing
+  description: Start mowing a specific zone.
+  fields:
+    zone_id:
+      name: Zone ID
+      description: The ID of the zone to mow.
+      required: true
+      selector:
+        text:
+
+set_mowing_direction:
+  name: Set mowing direction
+  description: Set the mowing direction angle in degrees.
+  fields:
+    angle:
+      name: Angle
+      description: Mowing direction angle in degrees.
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 359
+          step: 1
+          unit_of_measurement: "°"
+          mode: slider
